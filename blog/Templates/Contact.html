@@ -1,0 +1,350 @@
+{% load static %}
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Solatec Header Navigation</title>
+    <!-- Font Awesome Icons CDN -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="{% static 'style.css' %}" />
+    <script src="{% static 'script.js' %}"></script>
+  </head>
+  <body>
+    <!-- Header Start -->
+    <header class="site-header">
+      <!-- Top Bar -->
+      <div class="top-bar">
+        <div class="top-bar-left">
+          <span
+            ><i class="far fa-envelope"></i> Email:
+            <a href="info@solar.kwikone.com">info@solar.kwikone.com</a></span
+          >
+          <span><i class="far fa-clock"></i> Hours: Mon-Fri: 9.30 - 6.30</span>
+          <a
+            href="https://maps.app.goo.gl/jr89oV599ebH9PtR8"
+            class="get-directions"
+            ><i class="fas fa-map-marker-alt"></i> Get Directions</a
+          >
+        </div>
+        <div class="top-bar-right">
+          <div class="search-box">
+            <i class="fas fa-search search-icon"></i>
+            <input type="text" placeholder="Type Your Search Words..." />
+          </div>
+          <div class="social-icons">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Main Navigation Bar -->
+      <div class="main-header">
+        <!-- Logo Section -->
+        <div class="logo-container">
+          <a href="/" class="logo">
+            <div class="logo-image">
+              <img src="{% static 'images/add13.jpeg' %}" alt="Solatec Logo" />
+            </div>
+          </a>
+        </div>
+
+        <!-- Navigation Links -->
+        <nav class="nav-menu">
+          <ul>
+            <li class="active">
+              <a href="{% url 'home' %}">Home</a>
+            </li>
+
+            <li>
+              <a href="{% url 'About_us' %}">About us</a>
+            </li>
+            <li>
+              <a href="{% url 'Services' %}">Services </a>
+            </li>
+            <li>
+              <a href="{% url 'Gallery' %}">Gallery </a>
+            </li>
+            <li>
+              <a href="{% url 'Contact' %}">Contact Us </a>
+            </li>
+          </ul>
+        </nav>
+
+        <!-- Right Action Area -->
+        <div class="header-actions">
+          <!-- Phone Number -->
+          <div class="phone-number">
+            <i class="fa-solid fa-phone-volume"></i>
+            <span>+91 9119121204</span>
+          </div>
+
+          <!-- Request Quote Button -->
+          <a href="#" class="btn-quote">
+            Request A Quote <i class="fas fa-arrow-circle-right"></i>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Page Banner Section (By default bg-1 active hai) -->
+    <section class="page-banner bg-1" id="bannerSection">
+      <!-- Overlay for dark contrast -->
+      <div class="banner-overlay"></div>
+
+      <!-- Centered Content -->
+      <div class="banner-content">
+        <h1 class="page-title">Contact Us</h1>
+
+        <!-- Breadcrumb Navigation -->
+        <ul class="breadcrumb">
+          <li><a href="/">Home</a></li>
+          <li class="separator"><i class="fa-solid fa-chevron-right"></i></li>
+          <li class="active">Contact Us</li>
+        </ul>
+      </div>
+
+      <!-- Scroll Down Floating Button -->
+      <div class="scroll-down-btn" id="scrollDownBtn">
+        <div class="glow-effect"></div>
+        <button class="circle-btn">
+          <i class="fa-solid fa-arrow-down"></i>
+        </button>
+      </div>
+
+      <!-- Dynamic Class Changer Controls (Demo/Testing) -->
+      <div class="bg-switch-controls">
+        <button class="switch-btn active" onclick="changeBgClass('bg-1')">
+          BG 1
+        </button>
+        <button class="switch-btn" onclick="changeBgClass('bg-2')">BG 2</button>
+        <button class="switch-btn" onclick="changeBgClass('bg-3')">BG 3</button>
+      </div>
+    </section>
+
+    <section class="git-section">
+      <div class="git-container">
+        <!-- Left Side Info Box -->
+        <div class="git-info-box">
+          <div class="git-info-item">
+            <h4 class="git-info-title">Our Location</h4>
+            <p class="git-info-text">
+              21/284, Kaveri Path, Sector 21, Mansarovar, Jaipur, Rajasthan
+              302020
+            </p>
+          </div>
+
+          <div class="git-info-item">
+            <h4 class="git-info-title">Quick Contact</h4>
+            <p class="git-info-text">Email: info@solar.kwikone.com</p>
+            <p class="git-info-text">Support: info@solar.kwikone.com</p>
+          </div>
+
+          <div class="git-info-item">
+            <h4 class="git-info-title">Opening Hours</h4>
+            <p class="git-info-text">From Monday - Friday</p>
+            <p class="git-info-text">8 am to 7 pm</p>
+          </div>
+
+          <button class="git-quote-btn">
+            <i class="fa-solid fa-arrow-right-to-bracket"></i> Request A Quote
+          </button>
+        </div>
+
+        <!-- Right Side Contact Form -->
+        <div class="git-form-box">
+          <h2 class="git-form-title">Get In Touch</h2>
+          <p class="git-form-desc">
+            We take great pride in everything that we do, complete control over
+            products allows us to ensure our customers receive the best quality
+            service.
+          </p>
+
+          {% if messages %} {% for message in messages %}
+          <script>
+            alert("{{ message }}");
+          </script>
+          {% endfor %} {% endif %}
+
+          <form
+            id="contactForm"
+            class="git-form"
+            method="POST"
+            action="/Contact/"
+            enctype="multipart/form-data"
+          >
+            {% csrf_token %}
+
+            <div class="git-form-row">
+              <input type="text" name="name" placeholder="Name" required />
+              <input type="email" name="email" placeholder="Email" required />
+            </div>
+
+            <div class="git-form-row">
+              <input type="tel" name="phone" placeholder="Phone" required />
+              <input
+                type="text"
+                name="location"
+                placeholder="Location"
+                required
+              />
+
+              <div class="git-form-group">
+                <input type="file" name="image" accept="image/*" />
+              </div>
+            </div>
+
+            <div class="git-form-group">
+              <textarea
+                name="message"
+                rows="5"
+                placeholder="Additional Details!"
+              ></textarea>
+            </div>
+
+            <button type="submit" class="git-submit-btn">Submit Request</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="gmap-section">
+      <!-- Map Wrapper -->
+      <div class="gmap-wrapper">
+        <!-- Embedded Google Map Iframe -->
+        <iframe
+          class="gmap-iframe"
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3558.8935875999587!2d75.7505100760004!3d26.87512176170394!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x396db4fb93450fa7%3A0x7a1fada0d24e5628!2s21%2F284%2C%2021%2F284%2C%20Kaveri%20Path%2C%20Sector%2021%2C%20Mansarovar%2C%20Jaipur%2C%20Rajasthan%20302020!5e0!3m2!1sen!2sin!4v1785395451765!5m2!1sen!2sin"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+        >
+        </iframe>
+
+        <!-- Top-Left Floating Info Card -->
+        <div class="gmap-info-card">
+          <div class="gmap-card-header">
+            <div>
+              <h3 class="gmap-place-title">London Eye</h3>
+              <p class="gmap-address">
+                21/284, Kaveri Path, Sector 21, Mansarovar, Jaipur, Rajasthan
+                302020
+              </p>
+            </div>
+            <a
+              href="https://maps.google.com"
+              target="_blank"
+              class="gmap-share-btn"
+              title="View larger map"
+            >
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+          </div>
+
+          <div class="gmap-rating-row">
+            <span class="gmap-score">4.5</span>
+            <div class="gmap-stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star-half-stroke"></i>
+            </div>
+            <a href="#" class="gmap-reviews-link">(203,127)</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="footer-container">
+        <div class="footer-grid">
+          <!-- Column 1: Quick Contact -->
+          <div class="footer-col">
+            <h4 class="footer-title">Quick Contact</h4>
+            <p class="contact-desc">
+              If you have any questions or need help, feel free to contact with
+              our team.
+            </p>
+            <a href="tel:9119121204" class="phone-link">
+              <i class="fas fa-phone-alt"></i> (141) 9119121204
+            </a>
+            <p class="address-text">
+              21/284, Kaveri Path, Sector 21, Mansarovar, Jaipur, Rajasthan
+              302020
+            </p>
+            <a
+              href="https://maps.app.goo.gl/jr89oV599ebH9PtR8"
+              target="_blank"
+              class="directions-link"
+            >
+              <i class="fas fa-map-marker-alt"></i> Get Directions
+            </a>
+          </div>
+
+          <!-- Column 3: Services -->
+          <div class="footer-col">
+            <h4 class="footer-title">Home</h4>
+            <ul class="footer-links">
+              <li><a href="#">Home </a></li>
+              <li><a href="#">About Us </a></li>
+              <li><a href="#">Services </a></li>
+              <li><a href="#">Contact </a></li>
+            </ul>
+          </div>
+
+          <!-- Column 4: Support -->
+          <div class="footer-col">
+            <h4 class="footer-title">Support</h4>
+            <ul class="footer-links">
+              <li><a href="#">Contact</a></li>
+              <li><a href="#">Terms & Conditions</a></li>
+            </ul>
+          </div>
+
+          <!-- Column 5: Products Catalogue & Download -->
+          <div class="footer-col">
+            <h4 class="footer-title">Products Catalogue</h4>
+
+            <a href="{% static 'images/Kwik.pdf' %}" class="download-pdf-btn">
+              <i class="fa-solid fa-download"></i>
+              Download PDF
+            </a>
+
+            <div class="social-links">
+              <a href="#" class="social-icon"
+                ><i class="fab fa-facebook-f"></i
+              ></a>
+              <a href="#" class="social-icon"
+                ><i class="fa-brands fa-instagram"></i
+              ></a>
+              <a href="#" class="social-icon"
+                ><i class="fab fa-linkedin-in"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Legal Bar -->
+      <div class="footer-bottom">
+        <div class="footer-bottom-container">
+          <div class="legal-links">
+            <a href="#">Terms & Conditions</a> -
+            <a href="#">Privacy Policy</a> -
+            <a href="#">Sitemap</a>
+          </div>
+          <div class="copyright-text">
+            ©2022 Solatec, All Rights Reserved. With Love by
+            <a href="#" class="credit-link">CMSSuperheroes</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

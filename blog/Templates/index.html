@@ -1,0 +1,949 @@
+{% load static %}
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Solatec Header Navigation</title>
+    <!-- Font Awesome Icons CDN -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="{% static 'style.css' %}" />
+    <script src="{% static 'script.js' %}"></script>
+  </head>
+  <body>
+    <!-- Header Start -->
+    <header class="site-header">
+      <!-- Top Bar -->
+      <div class="top-bar">
+        <div class="top-bar-left">
+          <span
+            ><i class="far fa-envelope"></i> Email:
+            <a href="info@solar.kwikone.com"
+              >info@solar.kwikone.com</a
+            ></span
+          >
+          <span><i class="far fa-clock"></i> Hours: Mon-Fri: 9.30 - 6.30</span>
+          <a href="https://maps.app.goo.gl/jr89oV599ebH9PtR8" class="get-directions"
+            ><i class="fas fa-map-marker-alt"></i> Get Directions</a
+          >
+        </div>
+        <div class="top-bar-right">
+          <div class="search-box">
+            <i class="fas fa-search search-icon"></i>
+            <input type="text" placeholder="Type Your Search Words..." />
+          </div>
+          <div class="social-icons">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+         
+        </div>
+      </div>
+
+      <!-- Main Navigation Bar -->
+      <div class="main-header">
+        <!-- Logo Section -->
+        <div class="logo-container">
+    <a href="/" class="logo">
+        <div class="logo-image">
+            <img src="{% static 'images/add13.jpeg' %}" alt="Solatec Logo">
+        </div>
+    </a>
+</div>
+
+        <!-- Navigation Links -->
+   <nav class="nav-menu">
+  <ul>
+    <li class="active">
+      <a href="{% url 'home' %}">Home</a>
+    </li>
+
+    <li>
+      <a href="{% url 'About_us' %}">About us</a></li>
+    <li>
+      <a href="{% url 'Services' %}">Services </a> </li>
+    <li>
+      <a href="{% url 'Gallery' %}">Gallery </a></li>
+    <li>
+      <a href="{% url 'Contact' %}">Contact Us </a></li>
+  </ul>
+  </nav>
+
+        <!-- Right Action Area -->
+        <div class="header-actions">
+          <!-- Phone Number -->
+          <div class="phone-number">
+            <i class="fa-solid fa-phone-volume"></i>
+            <span>+91 9119121204</span>
+          </div>
+
+          <!-- Request Quote Button -->
+          <a href="#" class="btn-quote">
+            Request A Quote <i class="fas fa-arrow-circle-right"></i>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Hero Slider Container -->
+<section class="hero-slider">
+
+  <div class="slides-wrapper">
+
+    <!-- Slide 1 -->
+    <div
+      class="slide active"
+      style="
+        background-image:
+        linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+        url('{% static "images/slider.jpeg" %}');">
+      <div class="hero-content">
+        <span class="sub-heading">
+          Complete Commercial, Residential & Industrial Solar Systems
+        </span>
+        <h1>
+          Energize Society<br />
+          By Reliable Energy!
+        </h1>
+        <p>
+          As a leading regional distributor of solar supplies, we endeavor to provide fast, reliable, and knowledgeable service right in your neighborhood.
+        </p>
+        <div class="hero-buttons">
+          <a href="#" class="btn btn-primary">
+            <span class="btn-icon">
+              <i class="fas fa-arrow-right"></i>
+            </span>
+            More About Us!
+          </a>
+          <a href="#" class="btn btn-secondary">
+            Our Services
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Slide 2 -->
+    <div
+      class="slide"
+      style="
+        background-image:
+        linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
+        url('{% static "images/slider1.avif" %}');">
+      <div class="hero-content">
+        <span class="sub-heading">
+          Clean Energy Solutions
+        </span>
+        <h1>
+          Sustainable Power<br />
+          For Future Generations
+        </h1>
+        <p>
+          As a leading regional distributor of solar supplies, we endeavor to provide fast, reliable, and knowledgeable service right in your neighborhood.
+        </p>
+        <div class="hero-buttons">
+          <a href="#" class="btn btn-primary">
+            <span class="btn-icon">
+              <i class="fas fa-arrow-right"></i>
+            </span>
+            More About Us!
+          </a>
+          <a href="#" class="btn btn-secondary">
+            Our Services
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- Navigation Arrows -->
+
+  <button class="slider-arrow prev-arrow" id="prevBtn">
+    <i class="fas fa-chevron-left"></i>
+  </button>
+  <button class="slider-arrow next-arrow" id="nextBtn">
+    <i class="fas fa-chevron-right"></i>
+  </button>
+  <!-- Side Buttons -->
+
+  <div class="side-actions">
+
+    <a href="#" class="side-btn cart-btn" title="Cart">
+      <i class="fas fa-shopping-cart"></i>
+    </a>
+
+    <a href="#" class="side-btn back-btn" title="Back">
+      <i class="fas fa-arrow-left"></i>
+    </a>
+
+  </div>
+
+
+</section>
+
+<!-- About Section -->
+  <section class="about-section">
+    <div class="container">
+      
+      <div class="top-heading">
+        <span class="sub-title">A World Wide Distributor Of Solar Supplies</span>
+        <h2>We Are Ready for a Solar-Powered Future.<br>Together, Let's Make the Most of Clean Energy.</h2>
+      </div>
+
+      <div class="about-grid">
+        
+        <!-- Stats Column -->
+        <div class="stats-column">
+          <div class="stat-item">
+            <h3 class="counter" data-target="6145">0</h3>
+            <p>Projects Completed In<br>Last 5 Years</p>
+          </div>
+          <div class="stat-item">
+            <h3 class="counter" data-target="2194">0</h3>
+            <p>Happy Customers Who<br>Trusted Us</p>
+          </div>
+          <div class="stat-item">
+            <h3 class="counter" data-target="241">0</h3>
+            <p>Awards Milestones<br>Awarded To Us</p>
+          </div>
+        </div>
+
+        <!-- Center Image & Play Button -->
+        <div class="image-column">
+          <div class="img-wrapper">
+            <img src="{% static 'images/a1.avif' %}" alt="Wind & Solar Energy" />
+            
+            <!-- Video Play Trigger -->
+            <div class="video-card" id="playVideoBtn">
+              <button class="play-btn" type="button">
+                <i class="fas fa-play"></i>
+              </button>
+              <span>Watch Our<br>Intro!</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Content Column -->
+        <div class="content-column">
+          <div class="icon-box">
+            <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#43b02a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.4 19 2c1 2 2 4.1 1.4 9-1.3 1.6-2.4 2.5-3.4 3"></path>
+              <path d="M12 10a2 2 0 1 0 0 4 2 2 0 0 0 0-4z"></path>
+              <path d="M12 2v2m0 16v2m10-10h-2M4 12H2m15.07-7.07l-1.41 1.41M6.34 17.66l-1.41 1.41m0-14.14l1.41 1.41m11.32 11.32l1.41 1.41"></path>
+            </svg>
+          </div>
+
+          <p class="highlight-text">
+               We are committed to creating a sustainable future by delivering reliable, affordable, and innovative solar energy solutions that power lives and protect our planet.          </p>
+
+          <p class="body-text">
+            Solar energy is the smart, clean, and sustainable way to power your home and business. Save energy, reduce costs, and build a greener future with us.          </p>
+
+          <p class="body-text">
+            Solar energy is one of the cleanest and most reliable sources of renewable power. It helps reduce electricity costs, lowers carbon emissions, and creates a sustainable future for generations to come. By harnessing the power of the sun, we provide efficient, affordable, and eco-friendly energy solutions for homes, businesses, and industries.
+          </p>
+
+          <div class="founder-area">
+            <a href="#" class="btn-learn">
+              <span class="btn-arrow"><i class="fas fa-arrow-right"></i></span>
+              Learn More
+            </a>
+            <div class="founder-info">
+              <span class="signature">Dominic savio joseph</span>
+              <span class="designation"> Director</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Video Modal Popup -->
+  <div class="video-modal" id="videoModal">
+    <div class="modal-overlay" id="modalOverlay"></div>
+    <div class="modal-content">
+      <button class="close-btn" id="closeModalBtn">&times;</button>
+      <div class="iframe-container">
+        <!-- YouTube Video Link (autoplay support ke sath) -->
+        <iframe id="videoIframe" src="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- Services Section -->
+  <section class="services-section">
+    <div class="container">
+      
+      <!-- Top Section Grid Header -->
+      <div class="services-header">
+        <div class="header-left">
+          <span class="sub-title">Fostering the Growth of Solar Energy Market</span>
+          <h2>Providing Reliable Solar Materials for Manufacturers, Installers, and Contractors Worldwide.</h2>
+        </div>
+        <div class="header-right">
+          <p class="description">
+           Our solar business is dedicated to delivering innovative photovoltaic (PV) solutions that help reduce manufacturing costs while enhancing the efficiency, performance, and reliability of solar energy systems. We empower manufacturers, installers, and businesses with high-quality solar products for a cleaner and more sustainable future.
+          </p>
+          <div class="header-buttons">
+            <a href="#" class="btn btn-green">
+              <span class="btn-icon"><i class="fas fa-arrow-right"></i></span>
+              Request A Quote
+            </a>
+            <a href="#" class="btn btn-link">
+              <span class="circle-icon"><i class="fas fa-arrow-right"></i></span>
+              Explore All Services
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Services Cards Carousel Slider -->
+      <div class="cards-carousel-wrapper">
+        <div class="cards-track" id="cardsTrack">
+          
+          <!-- Card 1 -->
+          <div class="service-card">
+            <div class="card-img-box">
+              <img src="{% static 'images/as.jpg' %}" alt="Solar Energy Systems" />
+            </div>
+            <div class="card-content">
+              <h3>Solar Energy Systems</h3>
+              <p>Solar power plants convert sunlight into clean electricity using advanced photovoltaic technology, providing reliable and sustainable energy for homes, businesses, and industries</p>
+              <a href="#" class="btn-read-more">
+                <span class="icon-circle"><i class="fas fa-arrow-right"></i></span> Read More
+              </a>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="service-card">
+            <div class="card-img-box">
+              <img src="{% static 'images/as1.jpeg' %}" alt="Rooftop Solar Solutions" />
+            </div>
+            <div class="card-content">
+              <h3>Rooftop Solar Solutions</h3>
+              <p>Rooftop solar systems help homeowners and businesses generate their own electricity, reduce energy bills, and contribute to a greener environment.</p>
+              <a href="#" class="btn-read-more">
+                <span class="icon-circle"><i class="fas fa-arrow-right"></i></span> Read More
+              </a>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="service-card">
+            <div class="card-img-box">
+              <img src="{% static 'images/as2.jpeg' %}" alt="Solar EPC Services" />
+            </div>
+            <div class="card-content">
+              <h3>Solar EPC Services</h3>
+              <p>Commercial solar solutions provide cost-effective and efficient energy systems that help businesses lower operational expenses and achieve sustainability goals.</p>
+              <a href="#" class="btn-read-more">
+                <span class="icon-circle"><i class="fas fa-arrow-right"></i></span> Read More
+              </a>
+            </div>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="service-card">
+            <div class="card-img-box">
+              <img src="{% static 'images/as3.webp' %}" alt="Battery Energy Storage" />
+            </div>
+            <div class="card-content">
+              <h3>Battery Energy Storage</h3>
+              <p>Industrial solar projects deliver high-capacity renewable energy solutions that improve productivity while reducing electricity costs and carbon emissions.</p>
+              <a href="#" class="btn-read-more">
+                <span class="icon-circle"><i class="fas fa-arrow-right"></i></span> Read More
+              </a>
+            </div>
+          </div>
+
+          <!-- Card 5 (Extra Card for Sliding Effect) -->
+          <div class="service-card">
+            <div class="card-img-box">
+              <img src="{% static 'images/as4.jpeg' %}" alt="Solar Panels" />
+            </div>
+            <div class="card-content">
+              <h3>Solar Inverter Solutions</h3>
+              <p>Professional solar panel installation ensures maximum energy production, long-term performance, and safe operation for every solar system.</p>
+              <a href="#" class="btn-read-more">
+                <span class="icon-circle"><i class="fas fa-arrow-right"></i></span> Read More
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Bottom Footer Info & Slider Arrows -->
+      <div class="services-footer">
+        <p class="footer-text">
+         We provide comprehensive maintenance and support to maximize your solar system's efficiency, reliability, and long-term performance. <a href="#">Find Your Solution &rarr;</a>
+        </p>
+        
+        <!-- Navigation Arrows -->
+        <div class="carousel-arrows">
+          <button class="arrow-btn" id="prevCardBtn"><i class="fas fa-chevron-left"></i></button>
+          <button class="arrow-btn" id="nextCardBtn"><i class="fas fa-chevron-right"></i></button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Features Section -->
+  <section class="features-section">
+    <div class="features-container">
+      
+      <!-- Left Column: Main Text & CTA Button -->
+      <div class="features-left">
+        <span class="sub-title">Making Tomorrow Different Today.</span>
+        <h2 class="main-title">
+         Empowering Communities with Sustainable and Reliable Energy Solutions!
+        </h2>
+        <p class="description">
+          As the demand for solar energy continues to grow, expanding manufacturing capacity across the solar value chain has become essential. We invest in advanced technologies and high-quality production to deliver efficient, reliable, and cost-effective solar solutions for a sustainable future.
+        </p>
+        <p class="description">
+          As the solar industry continues to evolve, overcoming these challenges requires advanced technology, efficient manufacturing, and a strong commitment to sustainability. Our mission is to power the world with dependable and innovative solar energy solutions.
+        </p>
+        
+        <a href="#" class="btn-features">
+          <span class="btn-icon"><i class="fas fa-arrow-right"></i></span>
+          Explore All Features!
+        </a>
+      </div>
+
+      <!-- Right Column: Features Grid (2 Columns) -->
+      <div class="features-right">
+        
+        <!-- Feature 1: Save Your Money -->
+        <div class="feature-item">
+          <div class="feature-icon">
+            <!-- Green Outline Hands Holding Energy Icon -->
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#43b02a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"></path>
+              <path d="M7 14c0 3 2.5 5 5 5s5-2 5-5c0-2-1.5-3.5-3-4.5V7a2 2 0 0 0-4 0v2.5C8.5 10.5 7 12 7 14z"></path>
+            </svg>
+          </div>
+          <h3 class="feature-title">Save Your Money</h3>
+          <p class="feature-desc">
+            Save money on utilities or increase the value of your home by installing solar panels as a great option.
+          </p>
+        </div>
+
+        <!-- Feature 2: 5 Stars Customer Service -->
+        <div class="feature-item">
+          <div class="feature-icon">
+            <!-- Globe with Leaf Icon -->
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#43b02a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="9"></circle>
+              <path d="M3.6 9h16.8M3.6 15h16.8"></path>
+              <path d="M11.5 3a17 17 0 0 0 0 18M12.5 3a17 17 0 0 1 0 18"></path>
+            </svg>
+          </div>
+          <h3 class="feature-title">5 Stars Customer Service</h3>
+          <p class="feature-desc">
+            Understand that we must go above our customer expectations during each interaction always.
+          </p>
+        </div>
+
+        <!-- Feature 3: Your Home Is Energy -->
+        <div class="feature-item">
+          <div class="feature-icon">
+            <!-- House with Solar Power Icon -->
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#43b02a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-9.5z"></path>
+              <path d="M12 9v6M9 12h6"></path>
+            </svg>
+          </div>
+          <h3 class="feature-title">Your Home Is Energy</h3>
+          <p class="feature-desc">
+            Everyday the sun provides us with an abundance of free energy by placing solar panels on your roof.
+          </p>
+        </div>
+
+        <!-- Feature 4: Consultation & Planning -->
+        <div class="feature-item">
+          <div class="feature-icon">
+            <!-- Gear/Energy Icon -->
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#43b02a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"></path>
+            </svg>
+          </div>
+          <h3 class="feature-title">Consultation & Planning</h3>
+          <p class="feature-desc">
+            Our remote industrial solar systems are designed to reliably power our clients critical remote locations.
+          </p>
+        </div>
+
+        <!-- Feature 5: Certified Engineers -->
+        <div class="feature-item">
+          <div class="feature-icon">
+            <!-- Truck / Service Icon -->
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#43b02a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="1" y="3" width="15" height="13" rx="2"></rect>
+              <path d="M16 8h4l3 3v5h-7V8z"></path>
+              <circle cx="5.5" cy="18.5" r="2.5"></circle>
+              <circle cx="18.5" cy="18.5" r="2.5"></circle>
+            </svg>
+          </div>
+          <h3 class="feature-title">Certified Engineers</h3>
+          <p class="feature-desc">
+            Our sales engineers on our staff have years of experience and can design any complete solar system.
+          </p>
+        </div>
+
+        <!-- Green Banner Card: Awards & Milestones -->
+        <div class="awards-card">
+          <h3>Awards &<br>Milestones</h3>
+          <p>Benefiting from nearly 20 years experience.</p>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <section class="services-container">
+    <div class="cards-grid">
+
+      <!-- Card 1 -->
+      <div class="image-card">
+        <div class="card-img-wrapper">
+          <!-- Poster Image Placeholders (Aap yahan apni poster images ka path/URL lagayein) -->
+          <img src="{% static 'images/1.png' %}" alt="On-Grid Solar Systems Poster" />
+        </div>
+        <div class="green-icon-bubble">
+          <i class="fas fa-th"></i>
+        </div>
+        <h3 class="card-title">On-Grid Solar<br>Systems</h3>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="image-card">
+        <div class="card-img-wrapper">
+          <img src="{% static 'images/2.png' %}" alt="Our Kwik Solar Services Poster" />
+        </div>
+        <div class="green-icon-bubble">
+          <i class="fas fa-water"></i>
+        </div>
+        <h3 class="card-title">Our Kwik Solar<br>Services</h3>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="image-card">
+        <div class="card-img-wrapper">
+          <img src="{% static 'images/3.png' %}" alt="Off-Grid & Battery Systems Poster" />
+        </div>
+        <div class="green-icon-bubble">
+          <i class="fas fa-bolt"></i>
+        </div>
+        <h3 class="card-title">Off-Grid & Battery<br>Systems</h3>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="image-card">
+        <div class="card-img-wrapper">
+          <img src="{% static 'images/am00.png' %}" alt="Solar Maintenance Poster" />
+        </div>
+        <div class="green-icon-bubble">
+          <i class="fas fa-tools"></i>
+        </div>
+        <h3 class="card-title">Maintenance &<br>Care Support</h3>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="testimonials-map-section">
+    <!-- Header Title -->
+    <div class="section-header">
+      <span class="sub-heading">Customers Doing it Their Way</span>
+      <h2 class="main-heading">See Customers Share Their<br>Stories & Insights</h2>
+    </div>
+
+    <!-- Map Container with Pins & Active Tooltip -->
+    <div class="map-container">
+      <!-- Light Gray World Map Overlay -->
+      <img src="https://upload.wikimedia.org/wikipedia/commons/8/80/World_map_-_low_resolution.svg" class="map-bg" alt="World Map">
+
+      <!-- Active Testimonial Popup Box -->
+      <div class="testimonial-popup" id="testimonialPopup">
+        <p id="popupText">Solatec has been absolutely the best to work with. Their attention to detail and customer support was amazing!!</p>
+      </div>
+
+      <!-- Map Pins (Customer Avatars) -->
+      <div class="map-pin active" style="top: 22%; left: 39%;" data-text="Solatec has been absolutely the best to work with. Their attention to detail and customer support was amazing!!">
+        <img src="https://i.pravatar.cc/100?img=12" alt="Customer 1">
+      </div>
+
+      <div class="map-pin" style="top: 35%; left: 30%;" data-text="Great experience installing solar panels! Reduced our energy bills drastically from month one.">
+        <img src="https://i.pravatar.cc/100?img=32" alt="Customer 2">
+        
+      </div>
+
+      <div class="map-pin" style="top: 48%; left: 34%;" data-text="Professional staff and fast installation. Highly recommended for commercial solar setups.">
+        <img src="https://i.pravatar.cc/100?img=47" alt="Customer 3">
+      </div>
+
+      <div class="map-pin" style="top: 52%; left: 45%;" data-text="Outstanding service quality and reliable long-term battery support!!">
+        <img src="https://i.pravatar.cc/100?img=68" alt="Customer 4">
+      </div>
+
+      <div class="map-pin" style="top: 38%; left: 58%;" data-text="Top-tier customer support and smooth planning process from start to finish.">
+        <img src="https://i.pravatar.cc/100?img=15" alt="Customer 5">
+      </div>
+    </div>
+
+    <!-- Bottom Action Cards -->
+    <div class="bottom-cards-container">
+      
+      <!-- Card 1: Design & Shipping -->
+      <div class="action-card">
+        <div class="card-top-line"></div>
+        <div class="card-body">
+          <div class="card-icon">
+            <svg width="45" height="45" viewBox="0 0 24 24" fill="none" stroke="#43b02a" stroke-width="1.5">
+              <rect x="2" y="3" width="20" height="12" rx="2"></rect>
+              <path d="M6 12l2-4 3 3 4-5 3 4"></path>
+              <path d="M8 21h8M12 15v6"></path>
+            </svg>
+          </div>
+          <div class="card-text">
+            <h3>Design & Shipping</h3>
+            <p>We collaborate with you to design and deliver a system that meets your utility usage and selecting equipments.</p>
+            <a href="#" class="card-link green-link">
+              <span class="icon-circle"><i class="fas fa-arrow-right"></i></span>
+              Schedule A Visit
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2: Contract & Install -->
+      <div class="action-card">
+        <div class="card-top-line"></div>
+        <div class="card-body">
+          <div class="card-icon">
+            <svg width="45" height="45" viewBox="0 0 24 24" fill="none" stroke="#43b02a" stroke-width="1.5">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+              <polyline points="14 2 14 8 20 8"></polyline>
+              <line x1="16" y1="13" x2="8" y2="13"></line>
+              <line x1="16" y1="17" x2="8" y2="17"></line>
+            </svg>
+          </div>
+          <div class="card-text">
+            <h3>Contract & Install</h3>
+            <p>Whether you want to install the system on your own or hire local contractors directly managing the installation.</p>
+            <a href="#" class="card-link dark-link">
+              <span class="icon-circle dark"><i class="fas fa-arrow-right"></i></span>
+              Request A Quote
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Bottom Footer Link -->
+    <div class="footer-note">
+      Discover independence through the power of solar, <a href="#">Explore Our Plans <i class="fas fa-arrow-right"></i></a>
+    </div>
+
+  </section>
+
+  <!-- Hero Quote Section -->
+  <section class="quote-section">
+    <div class="quote-container">
+      
+      <!-- Left Content Column -->
+      <div class="quote-left">
+        <span class="sub-tag">Save Money, Save The Environment!</span>
+        <h1 class="hero-heading">
+          Providing Value To Our Clients Through Ongoing Product & Innovation.
+        </h1>
+        <p class="hero-desc">
+          Our Solar business now provides the preferred channel to market for some of the world's leading PV manufacturers and our solar professionals work jointly with partners on enhancing product features, lowering lead times and improving cash flow.
+        </p>
+
+        <!-- 3 Feature Icons -->
+        <div class="features-row">
+          <div class="feature-box">
+            <div class="feature-icon">
+              <!-- Leaf / Earth Icon -->
+              <img src="{% static 'images/icon1.png' %}" alt="Logo" width="36" height="36">
+            </div>
+            <span>Environmental Sensitivity</span>
+          </div>
+
+          <div class="feature-box">
+            <div class="feature-icon">
+              <!-- Plant / Sprout Icon -->
+              <img src="{% static 'images/icon3.png' %}" alt="Logo" width="36" height="36">
+            </div>
+            <span>Personalised Solutions</span>
+          </div>
+
+          <div class="feature-box">
+            <div class="feature-icon">
+              <!-- Solar / Performance Icon -->
+              <img src="{% static 'images/icon2.png' %}" alt="Logo" width="36" height="36">
+            </div>
+            <span>Performance Measures</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Form Column -->
+      <div class="quote-right">
+        <form class="quote-form" id="quoteForm">
+          <h3>Request A Quote</h3>
+
+          <!-- Personal Data Fields -->
+          <div class="form-row">
+            <input type="text" placeholder="Name" required />
+            <input type="email" placeholder="Email" required />
+          </div>
+          <div class="form-row">
+            <input type="tel" placeholder="Phone" required />
+            <input type="text" placeholder="Address" />
+          </div>
+
+          <!-- System Data Dropdowns -->
+          <div class="form-section-title">System Data</div>
+          
+          <div class="form-row">
+            <select>
+              <option value="" disabled selected>System Installer?</option>
+              <option value="yes">Yes</option>
+              <option value="no">No</option>
+            </select>
+            <select>
+              <option value="" disabled selected>Project completed by?</option>
+              <option value="contractor">Contractor</option>
+              <option value="self">Self</option>
+            </select>
+          </div>
+
+          <div class="form-row">
+            <select>
+              <option value="" disabled selected>Monthly electric usage in kWh?</option>
+              <option value="0-500">0 - 500 kWh</option>
+              <option value="500-1000">500 - 1000 kWh</option>
+              <option value="1000+">1000+ kWh</option>
+            </select>
+            <select>
+              <option value="" disabled selected>Solar system type?</option>
+              <option value="on-grid">On-Grid</option>
+              <option value="off-grid">Off-Grid</option>
+              <option value="hybrid">Hybrid</option>
+            </select>
+          </div>
+
+          <div class="form-row">
+            <select>
+              <option value="" disabled selected>Solar panels place?</option>
+              <option value="roof">Rooftop</option>
+              <option value="ground">Ground Mounted</option>
+            </select>
+            <select>
+              <option value="" disabled selected>Materials on your roof?</option>
+              <option value="concrete">Concrete</option>
+              <option value="tile">Tile</option>
+              <option value="metal">Metal</option>
+            </select>
+          </div>
+
+          <!-- Radio Options -->
+          <div class="form-section-title">Preferred Contact Method</div>
+          <div class="radio-group">
+            <label><input type="radio" name="contact_method" value="all" checked /> All</label>
+            <label><input type="radio" name="contact_method" value="email" /> Email</label>
+            <label><input type="radio" name="contact_method" value="phone" /> Phone</label>
+          </div>
+
+          <!-- Submit Button -->
+          <button type="submit" class="btn-submit">
+            <span class="btn-arrow"><i class="fas fa-arrow-right"></i></span>
+            Submit Request
+          </button>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+<section class="recent-articles-section">
+  <div class="section-header">
+    <span class="sub-heading">News & Announcements</span>
+    <h2 class="main-heading">Recent Articles</h2>
+  </div>
+
+  <!-- Articles Grid -->
+  <div class="articles-grid">
+
+    <!-- Article Card 1 -->
+    <article class="article-card">
+      <div class="card-image-box">
+        <img src="{% static 'images/loop1.png' %}" alt="Filing Solar Power Permits">
+        <span class="category-badge">Insights, Solar</span>
+      </div>
+      <div class="card-body">
+        <div class="article-meta">
+          <span class="date">December 8, 2020</span> — <span class="author">Mike Dooley</span>
+        </div>
+        <h3 class="article-title">
+          <a href="#">Filing Solar Power Permits in 2020? Consider the Following Important Factors</a>
+        </h3>
+        <p class="article-excerpt">
+          All of these factors are important to consider when permitting your solar system, and can help streamline your process. Take the time to consider these...
+        </p>
+        <a href="#" class="read-more-btn">
+          <span class="btn-icon"><i class="fas fa-arrow-right"></i></span>
+          <span>Read More</span>
+        </a>
+      </div>
+    </article>
+
+    <!-- Article Card 2 -->
+    <article class="article-card">
+      <div class="card-image-box">
+        <img src="{% static 'images/loop2.png' %}" alt="How to Add Battery Backup">
+        <span class="category-badge">Battery, Systems</span>
+      </div>
+      <div class="card-body">
+        <div class="article-meta">
+          <span class="date">December 8, 2020</span> — <span class="author">Peter Allan</span>
+        </div>
+        <h3 class="article-title">
+          <a href="#">How to Add Battery Backup to an Existing Grid-Tied Solar System by Yourself!</a>
+        </h3>
+        <p class="article-excerpt">
+          Batteries are the most expensive part of a solar system. Between an appropriately size battery bank and a battery-based...
+        </p>
+        <a href="#" class="read-more-btn">
+          <span class="btn-icon"><i class="fas fa-arrow-right"></i></span>
+          <span>Read More</span>
+        </a>
+      </div>
+    </article>
+
+    <!-- Article Card 3 -->
+    <article class="article-card">
+      <div class="card-image-box">
+        <img src="{% static 'images/loop3.png' %}" alt="Energy Department Research">
+        <span class="category-badge">Energy, Research</span>
+      </div>
+      <div class="card-body">
+        <div class="article-meta">
+          <span class="date">December 8, 2020</span> — <span class="author">Sophia Berry</span>
+        </div>
+        <h3 class="article-title">
+          <a href="#">Energy Department Research Will Help Eagles Coexist with Wind Energy Deployment</a>
+        </h3>
+        <p class="article-excerpt">
+          Department of Energy, which is why we have funded six teams to improve technologies that will protect eagles sharing airspace with the new wind turbines...
+        </p>
+        <a href="#" class="read-more-btn">
+          <span class="btn-icon"><i class="fas fa-arrow-right"></i></span>
+          <span>Read More</span>
+        </a>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<footer class="site-footer">
+      <div class="footer-container">
+        <div class="footer-grid">
+          <!-- Column 1: Quick Contact -->
+          <div class="footer-col">
+            <h4 class="footer-title">Quick Contact</h4>
+            <p class="contact-desc">
+              If you have any questions or need help, feel free to contact with
+              our team.
+            </p>
+            <a href="tel:9119121204" class="phone-link">
+              <i class="fas fa-phone-alt"></i> (141) 9119121204
+            </a>
+            <p class="address-text">
+              21/284, Kaveri Path, Sector 21, Mansarovar, Jaipur, Rajasthan
+              302020
+            </p>
+            <a
+              href="https://maps.app.goo.gl/jr89oV599ebH9PtR8"
+              target="_blank"
+              class="directions-link"
+            >
+              <i class="fas fa-map-marker-alt"></i> Get Directions
+            </a>
+          </div>
+
+          <!-- Column 3: Services -->
+          <div class="footer-col">
+            <h4 class="footer-title">Home</h4>
+            <ul class="footer-links">
+              <li><a href="#">Home </a></li>
+              <li><a href="#">About Us </a></li>
+              <li><a href="#">Services </a></li>
+              <li><a href="#">Contact </a></li>
+            </ul>
+          </div>
+
+          <!-- Column 4: Support -->
+          <div class="footer-col">
+            <h4 class="footer-title">Support</h4>
+            <ul class="footer-links">
+              <li><a href="#">Contact</a></li>
+              <li><a href="#">Terms & Conditions</a></li>
+            </ul>
+          </div>
+
+          <!-- Column 5: Products Catalogue & Download -->
+          <div class="footer-col">
+            <h4 class="footer-title">Products Catalogue</h4>
+
+            <a href="{% static 'images/Kwik.pdf' %}" class="download-pdf-btn">
+              <i class="fa-solid fa-download"></i>
+              Download PDF
+            </a>
+
+            <div class="social-links">
+              <a href="#" class="social-icon"
+                ><i class="fab fa-facebook-f"></i
+              ></a>
+              <a href="#" class="social-icon"
+                ><i class="fa-brands fa-instagram"></i
+              ></a>
+              <a href="#" class="social-icon"
+                ><i class="fab fa-linkedin-in"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Legal Bar -->
+      <div class="footer-bottom">
+        <div class="footer-bottom-container">
+          <div class="legal-links">
+            <a href="#">Terms & Conditions</a> -
+            <a href="#">Privacy Policy</a> -
+            <a href="#">Sitemap</a>
+          </div>
+          <div class="copyright-text">
+            ©2022 Solatec, All Rights Reserved. With Love by
+            <a href="#" class="credit-link">CMSSuperheroes</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+  </body>
+</html>

@@ -1,0 +1,700 @@
+{% load static %}
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Solatec Header Navigation</title>
+    <!-- Font Awesome Icons CDN -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="{% static 'style.css' %}" />
+    <script src="{% static 'script.js' %}"></script>
+  </head>
+  <body>
+    <!-- Header Start -->
+    <header class="site-header">
+      <!-- Top Bar -->
+      <div class="top-bar">
+        <div class="top-bar-left">
+          <span
+            ><i class="far fa-envelope"></i> Email:
+            <a href="info@solar.kwikone.com"
+              >info@solar.kwikone.com</a
+            ></span
+          >
+          <span><i class="far fa-clock"></i> Hours: Mon-Fri: 9.30 - 6.30</span>
+          <a href="https://maps.app.goo.gl/jr89oV599ebH9PtR8" class="get-directions"
+            ><i class="fas fa-map-marker-alt"></i> Get Directions</a
+          >
+        </div>
+        <div class="top-bar-right">
+          <div class="search-box">
+            <i class="fas fa-search search-icon"></i>
+            <input type="text" placeholder="Type Your Search Words..." />
+          </div>
+          <div class="social-icons">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Main Navigation Bar -->
+      <div class="main-header">
+        <!-- Logo Section -->
+        <div class="logo-container">
+    <a href="/" class="logo">
+        <div class="logo-image">
+            <img src="{% static 'images/add13.jpeg' %}" alt="Solatec Logo">
+        </div>
+    </a>
+</div>
+
+        <!-- Navigation Links -->
+        <nav class="nav-menu">
+          <ul>
+            <li class="active">
+              <a href="{% url 'home' %}">Home</a>
+            </li>
+
+            <li>
+              <a href="{% url 'About_us' %}">About us</a>
+            </li>
+            <li>
+              <a href="{% url 'Services' %}">Services </a>
+            </li>
+            <li>
+              <a href="{% url 'Gallery' %}">Gallery </a>
+            </li>
+            <li>
+              <a href="{% url 'Contact' %}">Contact Us </a>
+            </li>
+          </ul>
+        </nav>
+
+        <!-- Right Action Area -->
+        <div class="header-actions">
+          <!-- Phone Number -->
+          <div class="phone-number">
+            <i class="fa-solid fa-phone-volume"></i>
+            <span>+91 9119121204</span>
+          </div>
+
+          <!-- Request Quote Button -->
+          <a href="#" class="btn-quote">
+            Request A Quote <i class="fas fa-arrow-circle-right"></i>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- HERO VIDEO SECTION -->
+    <section class="v-hero-wrapper">
+      <!-- Background Video & Dark Overlay -->
+      <div class="v-video-container">
+        <video class="v-bg-video" autoplay loop muted playsinline>
+          <source src="{% static 'images/solar educational video.mp4' %}" type="video/mp4" />
+          Your browser does not support the video tag.
+        </video>
+        <div class="v-overlay"></div>
+      </div>
+
+      <!-- Navigation Arrows -->
+      <button class="v-slider-arrow v-arrow-left" id="vPrevBtn">
+        <i class="fa-solid fa-chevron-left"></i>
+      </button>
+      <button class="v-slider-arrow v-arrow-right" id="vNextBtn">
+        <i class="fa-solid fa-chevron-right"></i>
+      </button>
+
+      <!-- Main Content Box -->
+      <div class="v-hero-inner">
+        <h1 class="v-hero-heading">Shaping Future Of<br />Solar Energy!</h1>
+        <p class="v-hero-subtext">
+          As a worldwide distributor of solar supplies, we endeavor to provide
+          fast and knowledgeable service, we can get you materials by sea or
+          air.
+        </p>
+
+        <!-- 4 Icon Boxes -->
+        <div class="v-feature-icons">
+          <div class="v-icon-box">
+            <i class="fa-solid fa-hands-holding-circle"></i>
+          </div>
+          <div class="v-icon-box">
+            <i class="fa-solid fa-house-chimney-window"></i>
+          </div>
+          <div class="v-icon-box">
+            <i class="fa-solid fa-charging-station"></i>
+          </div>
+          <div class="v-icon-box"><i class="fa-solid fa-leaf"></i></div>
+        </div>
+      </div>
+
+      <!-- Bottom Floating Feature Cards -->
+      <div class="v-bottom-cards-wrapper">
+        <div class="v-bottom-cards-container">
+          <!-- Highlighted Green Card -->
+          <div class="v-info-card v-highlight-card">
+            <h3 class="v-card-title"> Fostering Growth of Local Rooftop Solar!</h3>
+            <p class="v-card-desc">
+             Benefiting from 2+ years of experience in solar residential installation.
+            </p>
+          </div>
+
+          <!-- White Card 1 -->
+          <div class="v-info-card v-white-card">
+            <h3 class="v-card-title">Smart Strategy</h3>
+            <p class="v-card-desc">
+             Our installations meet strict safety requirements and are certified to the highest Jaipur solar standards.
+            </p>
+            <a href="#" class="v-card-arrow"
+              ><i class="fa-solid fa-arrow-right"></i
+            ></a>
+          </div>
+
+         
+
+          <!-- White Card 3 -->
+          <div class="v-info-card v-white-card">
+            <h3 class="v-card-title">Precision Site Testing</h3>
+            <p class="v-card-desc">
+             Utilising the latest digital assessment tools and decades of hands-on installation experience.
+            </p>
+            <a href="#" class="v-card-arrow"
+              ><i class="fa-solid fa-arrow-right"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="solar-intro-section">
+      <!-- Background Dotted Globe Graphic -->
+      <div class="bg-globe-graphic"></div>
+
+      <div class="solar-intro-container">
+        <!-- Left Column: Content -->
+        <div class="intro-content-col">
+          <h2 class="intro-heading">
+            We Are Ready For Solar Energy, All<br />We Need Is To Use It Well!
+          </h2>
+
+          <div class="intro-description-wrapper">
+            <div class="green-vertical-line"></div>
+            <div class="description-text">
+              <p class="highlight-text">
+                The increase in extreme weather events and rising sea levels are
+                unmistakable signs of climate change. Roughly 850 million people
+                still live without access to electricity, which is the
+                foundation of sustainable development.
+              </p>
+              <p class="sub-text">
+                How can we meet the growing demand for electricity while
+                protecting our climate and make planet a better place?
+              </p>
+            </div>
+          </div>
+
+          <!-- Play Intro Video Button Bar -->
+          <div class="video-intro-bar">
+            <span class="video-label">Watch Our Intro!</span>
+            <div class="line-divider"></div>
+
+            <button
+              class="play-video-btn"
+              id="openVideoBtn"
+              aria-label="Play Video"
+            >
+              <span class="ripple-ring"></span>
+              <span class="ripple-ring ring-delay"></span>
+              <i class="fas fa-play"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- Right Column: Image Grid -->
+        <div class="intro-images-col">
+          <div class="image-wrapper-top">
+            <img
+              src="{% static 'images/a4.jpg' %}"
+              alt="Engineers reviewing solar panels"
+            />
+          </div>
+          <div class="image-wrapper-bottom">
+            <img src="{% static 'images/a5.webp' %}" alt="Solar panel farm" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Optional Video Modal Pop-up -->
+    <div class="video-modal" id="videoModal">
+      <div class="video-modal-overlay" id="closeModalOverlay"></div>
+      <div class="video-modal-content">
+        <button class="close-modal-btn" id="closeModalBtn">&times;</button>
+        <div class="iframe-container">
+          <iframe
+            id="youtubeIframe"
+            src=""
+            frameborder="0"
+            allow="autoplay; encrypted-media"
+            allowfullscreen
+          ></iframe>
+        </div>
+      </div>
+    </div>
+
+    <div class="main-container">
+      <!-- Top Section: Heading & Buttons -->
+      <section class="supplier-header-section">
+        <span class="sub-heading"
+          >Evolving the growth of Solar Energy Market</span
+        >
+        <h1 class="main-heading">
+          A Leading Supplier Of Solar Materials For Manufacturers, And
+          Contractors.
+        </h1>
+
+        <div class="header-bottom-row">
+          <p class="description-text">
+            Our solar business is focused on developing PV industrial solutions
+            that increase manufacturer margins, while ensuring the high speed
+            and performance of solar materials products. Our PV business
+            experience enables us to deliver customized material sourcing,
+            financing and supply chain solutions for many years.
+          </p>
+          <div class="action-buttons">
+            <button class="btn btn-outlined" id="learnBtn">Learn More</button>
+            <button class="btn btn-filled" id="startBtn">Get Started</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Services Cards Row -->
+      <section class="services-cards-section">
+        <div class="cards-grid">
+          <!-- Card 1 -->
+          <div class="service-box">
+            <div class="box-icon"><i class="fa-solid fa-solar-panel"></i></div>
+            <h3 class="box-title">Solar Panels</h3>
+            <span class="box-tag">Services</span>
+            <p class="box-desc">
+              PV Modules generate clean energy from sunlight, delivering maximum
+              efficiency and long-term performance.
+            </p>
+            <a href="#" class="box-link"
+              >Read More <i class="fa-solid fa-circle-arrow-right"></i
+            ></a>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="service-box">
+            <div class="box-icon"><i class="fa-solid fa-wind"></i></div>
+            <h3 class="box-title">Wind Turbines</h3>
+            <p class="box-tag">Services</p>
+            <p class="box-desc">
+              Modern wind turbines are used for applications such as battery
+              charging for auxiliary power systems.
+            </p>
+            <a href="#" class="box-link"
+              >Read More <i class="fa-solid fa-circle-arrow-right"></i
+            ></a>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="service-box">
+            <div class="box-icon"><i class="fa-solid fa-water"></i></div>
+            <h3 class="box-title">Hydropower Plants</h3>
+            <p class="box-tag">Services</p>
+            <p class="box-desc">
+              Hydroelectric power plants can generate electricity to exploit the
+              energy of falling or flowing water.
+            </p>
+            <a href="#" class="box-link"
+              >Read More <i class="fa-solid fa-circle-arrow-right"></i
+            ></a>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="service-box">
+            <div class="box-icon"><i class="fa-solid fa-leaf"></i></div>
+            <h3 class="box-title">Fossil Resources</h3>
+            <p class="box-tag">Services</p>
+            <p class="box-desc">
+              Green chemistry is attracting immense interest to offer clean,
+              eco-green alternative energy technologies.
+            </p>
+            <a href="#" class="box-link"
+              >Read More <i class="fa-solid fa-circle-arrow-right"></i
+            ></a>
+          </div>
+        </div>
+
+        <!-- Arrow Controls -->
+        <div class="controls-row">
+          <p class="controls-text">
+            We drive the transition to more sustainable, reliable & affordable
+            energy systems. <a href="#">Find Your Solution &rarr;</a>
+          </p>
+          <div class="arrows-wrap">
+            <button class="arrow-btn" id="prevSlide">
+              <i class="fa-solid fa-chevron-left"></i>
+            </button>
+            <button class="arrow-btn" id="nextSlide">
+              <i class="fa-solid fa-chevron-right"></i>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Bottom Green Banner Section -->
+      <section class="green-banner-wrapper">
+        <div class="banner-img-box">
+          <img src="{% static 'images/man.webp' %}" alt="Wind Turbine" />
+        </div>
+
+        <div class="banner-green-content">
+          <h2 class="banner-heading">
+            Energize Society With Sustainable And Reliable Energy Systems!
+          </h2>
+          <p class="banner-paragraph">
+            In recent years, new capacity across the solar value chain became
+            necessary to support PV market's growth. However, the capital
+            required to establish and scale up wafer, solar cell and solar
+            module manufacturing facilities.
+          </p>
+
+          <div class="banner-features">
+            <div class="feature-block">
+              <div class="f-icon">
+                <i class="fa-solid fa-hand-holding-dollar"></i>
+              </div>
+              <div>
+                <h4 class="f-title">Save Your Money</h4>
+                <p class="f-desc">
+                  Solar energy utilities to increase the value of your property,
+                  installing solar panels on a green system.
+                </p>
+              </div>
+            </div>
+
+            <div class="feature-block">
+              <div class="f-icon"><i class="fa-solid fa-headset"></i></div>
+              <div>
+                <h4 class="f-title">24/7 Hours Customer Service</h4>
+                <p class="f-desc">
+                  Understand that we must go above and beyond our customer
+                  expectations during each interaction always.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <button class="btn btn-white-banner" id="requestBtn">
+            <i class="fa-solid fa-circle-check"></i> Request A Quote
+          </button>
+        </div>
+      </section>
+    </div>
+
+    <section class="lp-section">
+      <div class="lp-container">
+        <!-- Section Title -->
+        <h2 class="lp-title">Latest Projects</h2>
+
+        <!-- Projects Grid (6 Cards) -->
+        <div class="lp-grid">
+          <!-- Card 1 (Active/Green Highlighted State) -->
+          <article class="lp-card">
+            <div
+              class="lp-card-bg"
+              style="
+                background-image: url('{% static "images/man1.webp" %}');"></div>
+            <div class="lp-content-box lp-green-active">
+              <span class="lp-tag">Insights, Solar</span>
+              <h3 class="lp-heading">
+                Filing Solar Power Permits in 2020? Consider
+              </h3>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="lp-card">
+            <div
+              class="lp-card-bg"
+              style="
+                background-image: url('{% static "images/man2.webp" %}');"></div>
+            <div class="lp-content-box">
+              <span class="lp-tag">Battery, Systems</span>
+              <h3 class="lp-heading">
+                How to Add Battery Backup to an Existing Grid
+              </h3>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="lp-card">
+            <div
+              class="lp-card-bg"
+              style="
+                background-image: url('{% static "images/man3.webp" %}');"></div>
+            <div class="lp-content-box">
+              <span class="lp-tag">Energy, Research</span>
+              <h3 class="lp-heading">
+                Energy Department Research Will Help Eagles Coexist
+              </h3>
+            </div>
+          </article>
+
+          <!-- Card 4 -->
+          <article class="lp-card">
+            <div
+              class="lp-card-bg"
+              style="
+                background-image: url('{% static "images/man4.webp" %}');"></div>
+            <div class="lp-content-box">
+              <span class="lp-tag">Energy, Solar</span>
+              <h3 class="lp-heading">
+                Solar Power - The Middle East's Top Alternative
+              </h3>
+            </div>
+          </article>
+
+          <!-- Card 5 -->
+          <article class="lp-card">
+            <div
+              class="lp-card-bg"
+              style="
+                background-image: url('{% static "images/man5.webp" %}');"></div>
+            <div class="lp-content-box">
+              <span class="lp-tag">Insights, Research</span>
+              <h3 class="lp-heading">
+                Commercialization of Ready To Deploy Renewable Energy
+              </h3>
+            </div>
+          </article>
+
+          <!-- Card 6 -->
+          <article class="lp-card">
+            <div
+              class="lp-card-bg"
+              style="
+                background-image: url('{% static "images/man6.webp" %}');"></div>
+            <div class="lp-content-box">
+              <span class="lp-tag">Energy, Systems</span>
+              <h3 class="lp-heading">
+                The Influence of Environmental Conditions in NPA
+              </h3>
+            </div>
+          </article>
+        </div>
+
+        <!-- Button Container -->
+        <div class="lp-btn-wrapper">
+          <button class="lp-explore-btn" id="lpExploreBtn">
+            <span class="lp-icon-circle"
+              ><i class="fa-solid fa-arrow-right"></i
+            ></span>
+            Explore All Projects
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="recent-articles-section">
+      <div class="section-header">
+        <span class="sub-heading">News & Announcements</span>
+        <h2 class="main-heading">Recent Articles</h2>
+      </div>
+
+      <!-- Articles Grid -->
+      <div class="articles-grid">
+        <!-- Article Card 1 -->
+        <article class="article-card">
+          <div class="card-image-box">
+            <img
+              src="{% static 'images/man7.jpg' %}"
+              alt="Filing Solar Power Permits"
+            />
+            <span class="category-badge">Insights, Solar</span>
+          </div>
+          <div class="card-body">
+            <div class="article-meta">
+              <span class="date">December 8, 2020</span> —
+              <span class="author">Mike Dooley</span>
+            </div>
+            <h3 class="article-title">
+              <a href="#"
+                >Filing Solar Power Permits in 2020? Consider the Following
+                Important Factors</a
+              >
+            </h3>
+            <p class="article-excerpt">
+              All of these factors are important to consider when permitting
+              your solar system, and can help streamline your process. Take the
+              time to consider these...
+            </p>
+            <a href="#" class="read-more-btn">
+              <span class="btn-icon"><i class="fas fa-arrow-right"></i></span>
+              <span>Read More</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- Article Card 2 -->
+        <article class="article-card">
+          <div class="card-image-box">
+            <img
+              src="{% static 'images/man8.jpg' %}"
+              alt="How to Add Battery Backup"
+            />
+            <span class="category-badge">Battery, Systems</span>
+          </div>
+          <div class="card-body">
+            <div class="article-meta">
+              <span class="date">December 8, 2020</span> —
+              <span class="author">Peter Allan</span>
+            </div>
+            <h3 class="article-title">
+              <a href="#"
+                >How to Add Battery Backup to an Existing Grid-Tied Solar System
+                by Yourself!</a
+              >
+            </h3>
+            <p class="article-excerpt">
+              Batteries are the most expensive part of a solar system. Between
+              an appropriately size battery bank and a battery-based...
+            </p>
+            <a href="#" class="read-more-btn">
+              <span class="btn-icon"><i class="fas fa-arrow-right"></i></span>
+              <span>Read More</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- Article Card 3 -->
+        <article class="article-card">
+          <div class="card-image-box">
+            <img
+              src="{% static 'images/man9.webp' %}"
+              alt="Energy Department Research"
+            />
+            <span class="category-badge">Energy, Research</span>
+          </div>
+          <div class="card-body">
+            <div class="article-meta">
+              <span class="date">December 8, 2020</span> —
+              <span class="author">Sophia Berry</span>
+            </div>
+            <h3 class="article-title">
+              <a href="#"
+                >Energy Department Research Will Help Eagles Coexist with Wind
+                Energy Deployment</a
+              >
+            </h3>
+            <p class="article-excerpt">
+              Department of Energy, which is why we have funded six teams to
+              improve technologies that will protect eagles sharing airspace
+              with the new wind turbines...
+            </p>
+            <a href="#" class="read-more-btn">
+              <span class="btn-icon"><i class="fas fa-arrow-right"></i></span>
+              <span>Read More</span>
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="footer-container">
+        <div class="footer-grid">
+          <!-- Column 1: Quick Contact -->
+          <div class="footer-col">
+            <h4 class="footer-title">Quick Contact</h4>
+            <p class="contact-desc">
+              If you have any questions or need help, feel free to contact with
+              our team.
+            </p>
+            <a href="tel:9119121204" class="phone-link">
+              <i class="fas fa-phone-alt"></i> (141) 9119121204
+            </a>
+            <p class="address-text">
+              21/284, Kaveri Path, Sector 21, Mansarovar, Jaipur, Rajasthan
+              302020
+            </p>
+            <a
+              href="https://maps.app.goo.gl/jr89oV599ebH9PtR8"
+              target="_blank"
+              class="directions-link"
+            >
+              <i class="fas fa-map-marker-alt"></i> Get Directions
+            </a>
+          </div>
+
+          <!-- Column 3: Services -->
+          <div class="footer-col">
+            <h4 class="footer-title">Home</h4>
+            <ul class="footer-links">
+              <li><a href="#">Home </a></li>
+              <li><a href="#">About Us </a></li>
+              <li><a href="#">Services </a></li>
+              <li><a href="#">Contact </a></li>
+            </ul>
+          </div>
+
+          <!-- Column 4: Support -->
+          <div class="footer-col">
+            <h4 class="footer-title">Support</h4>
+            <ul class="footer-links">
+              <li><a href="#">Contact</a></li>
+              <li><a href="#">Terms & Conditions</a></li>
+            </ul>
+          </div>
+
+          <!-- Column 5: Products Catalogue & Download -->
+          <div class="footer-col">
+            <h4 class="footer-title">Products Catalogue</h4>
+
+            <a href="{% static 'images/Kwik.pdf' %}" class="download-pdf-btn">
+              <i class="fa-solid fa-download"></i>
+              Download PDF
+            </a>
+
+            <div class="social-links">
+              <a href="#" class="social-icon"
+                ><i class="fab fa-facebook-f"></i
+              ></a>
+              <a href="#" class="social-icon"
+                ><i class="fa-brands fa-instagram"></i
+              ></a>
+              <a href="#" class="social-icon"
+                ><i class="fab fa-linkedin-in"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Legal Bar -->
+      <div class="footer-bottom">
+        <div class="footer-bottom-container">
+          <div class="legal-links">
+            <a href="#">Terms & Conditions</a> -
+            <a href="#">Privacy Policy</a> -
+            <a href="#">Sitemap</a>
+          </div>
+          <div class="copyright-text">
+            ©2022 Solatec, All Rights Reserved. With Love by
+            <a href="#" class="credit-link">CMSSuperheroes</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

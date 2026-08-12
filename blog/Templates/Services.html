@@ -1,0 +1,388 @@
+{% load static %}
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Solatec Header Navigation</title>
+    <!-- Font Awesome Icons CDN -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="{% static 'style.css' %}" />
+    <script src="{% static 'script.js' %}"></script>
+  </head>
+  <body>
+    <!-- Header Start -->
+    <header class="site-header">
+      <!-- Top Bar -->
+      <div class="top-bar">
+        <div class="top-bar-left">
+          <span
+            ><i class="far fa-envelope"></i> Email:
+            <a href="info@solar.kwikone.com">info@solar.kwikone.com</a></span
+          >
+          <span><i class="far fa-clock"></i> Hours: Mon-Fri: 9.30 - 6.30</span>
+          <a
+            href="https://maps.app.goo.gl/jr89oV599ebH9PtR8"
+            class="get-directions"
+            ><i class="fas fa-map-marker-alt"></i> Get Directions</a
+          >
+        </div>
+        <div class="top-bar-right">
+          <div class="search-box">
+            <i class="fas fa-search search-icon"></i>
+            <input type="text" placeholder="Type Your Search Words..." />
+          </div>
+          <div class="social-icons">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Main Navigation Bar -->
+      <div class="main-header">
+        <!-- Logo Section -->
+        <div class="logo-container">
+          <a href="/" class="logo">
+            <div class="logo-image">
+              <img src="{% static 'images/add13.jpeg' %}" alt="Solatec Logo" />
+            </div>
+          </a>
+        </div>
+
+        <!-- Navigation Links -->
+        <nav class="nav-menu">
+          <ul>
+            <li class="active">
+              <a href="{% url 'home' %}">Home</a>
+            </li>
+
+            <li>
+              <a href="{% url 'About_us' %}">About us</a>
+            </li>
+            <li>
+              <a href="{% url 'Services' %}">Services </a>
+            </li>
+            <li>
+              <a href="{% url 'Gallery' %}">Gallery </a>
+            </li>
+            <li>
+              <a href="{% url 'Contact' %}">Contact Us </a>
+            </li>
+          </ul>
+        </nav>
+
+        <!-- Right Action Area -->
+        <div class="header-actions">
+          <!-- Phone Number -->
+          <div class="phone-number">
+            <i class="fa-solid fa-phone-volume"></i>
+            <span>+91 9119121204</span>
+          </div>
+
+          <!-- Request Quote Button -->
+          <a href="#" class="btn-quote">
+            Request A Quote <i class="fas fa-arrow-circle-right"></i>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Page Banner Section (By default bg-1 active hai) -->
+    <section class="page-banner bg-1" id="bannerSection">
+      <!-- Overlay for dark contrast -->
+      <div class="banner-overlay"></div>
+
+      <!-- Centered Content -->
+      <div class="banner-content">
+        <h1 class="page-title">Services</h1>
+
+        <!-- Breadcrumb Navigation -->
+        <ul class="breadcrumb">
+          <li><a href="/">Home</a></li>
+          <li class="separator"><i class="fa-solid fa-chevron-right"></i></li>
+          <li class="active">Services</li>
+        </ul>
+      </div>
+
+      <!-- Scroll Down Floating Button -->
+      <div class="scroll-down-btn" id="scrollDownBtn">
+        <div class="glow-effect"></div>
+        <button class="circle-btn">
+          <i class="fa-solid fa-arrow-down"></i>
+        </button>
+      </div>
+
+      <!-- Dynamic Class Changer Controls (Demo/Testing) -->
+      <div class="bg-switch-controls">
+        <button class="switch-btn active" onclick="changeBgClass('bg-1')">
+          BG 1
+        </button>
+        <button class="switch-btn" onclick="changeBgClass('bg-2')">BG 2</button>
+        <button class="switch-btn" onclick="changeBgClass('bg-3')">BG 3</button>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features-section">
+      <div class="features-container">
+        <!-- Left Column: Main Text & CTA Button -->
+        <div class="features-left">
+          <span class="sub-title">Making Tomorrow Different Today.</span>
+          <h2 class="main-title">
+            Energize Society With Sustainable And Reliable Energy Systems!
+          </h2>
+          <p class="description">
+            In recent years, new capacity across the solar value chain has
+            become necessary to support the PV market's growth. However, the
+            capital required to establish and scale-up wafer, solar cell and
+            solar module manufacturing facilities is considerable.
+          </p>
+          <p class="description">
+            Together, these factors pose a serious challenge to sustainable
+            operation and growth of global solar manufacturers.
+          </p>
+
+          <a href="#" class="btn-features">
+            <span class="btn-icon"><i class="fas fa-arrow-right"></i></span>
+            Explore All Features!
+          </a>
+        </div>
+
+        <!-- Right Column: Features Grid (2 Columns) -->
+        <div class="features-right">
+          <!-- Feature 1: Save Your Money -->
+          <div class="feature-item">
+            <div class="feature-icon">
+              <!-- Green Outline Hands Holding Energy Icon -->
+              <svg
+                width="40"
+                height="40"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="#43b02a"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path
+                  d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"
+                ></path>
+                <path
+                  d="M7 14c0 3 2.5 5 5 5s5-2 5-5c0-2-1.5-3.5-3-4.5V7a2 2 0 0 0-4 0v2.5C8.5 10.5 7 12 7 14z"
+                ></path>
+              </svg>
+            </div>
+            <h3 class="feature-title">Save Your Money</h3>
+            <p class="feature-desc">
+              Save money on utilities or increase the value of your home by
+              installing solar panels as a great option.
+            </p>
+          </div>
+
+          <!-- Feature 2: 5 Stars Customer Service -->
+          <div class="feature-item">
+            <div class="feature-icon">
+              <!-- Globe with Leaf Icon -->
+              <svg
+                width="40"
+                height="40"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="#43b02a"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <circle cx="12" cy="12" r="9"></circle>
+                <path d="M3.6 9h16.8M3.6 15h16.8"></path>
+                <path
+                  d="M11.5 3a17 17 0 0 0 0 18M12.5 3a17 17 0 0 1 0 18"
+                ></path>
+              </svg>
+            </div>
+            <h3 class="feature-title">5 Stars Customer Service</h3>
+            <p class="feature-desc">
+              Understand that we must go above our customer expectations during
+              each interaction always.
+            </p>
+          </div>
+
+          <!-- Feature 3: Your Home Is Energy -->
+          <div class="feature-item">
+            <div class="feature-icon">
+              <!-- House with Solar Power Icon -->
+              <svg
+                width="40"
+                height="40"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="#43b02a"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path
+                  d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-9.5z"
+                ></path>
+                <path d="M12 9v6M9 12h6"></path>
+              </svg>
+            </div>
+            <h3 class="feature-title">Your Home Is Energy</h3>
+            <p class="feature-desc">
+              Everyday the sun provides us with an abundance of free energy by
+              placing solar panels on your roof.
+            </p>
+          </div>
+
+          <!-- Feature 4: Consultation & Planning -->
+          <div class="feature-item">
+            <div class="feature-icon">
+              <!-- Gear/Energy Icon -->
+              <svg
+                width="40"
+                height="40"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="#43b02a"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"></path>
+              </svg>
+            </div>
+            <h3 class="feature-title">Consultation & Planning</h3>
+            <p class="feature-desc">
+              Our remote industrial solar systems are designed to reliably power
+              our clients critical remote locations.
+            </p>
+          </div>
+
+          <!-- Feature 5: Certified Engineers -->
+          <div class="feature-item">
+            <div class="feature-icon">
+              <!-- Truck / Service Icon -->
+              <svg
+                width="40"
+                height="40"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="#43b02a"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <rect x="1" y="3" width="15" height="13" rx="2"></rect>
+                <path d="M16 8h4l3 3v5h-7V8z"></path>
+                <circle cx="5.5" cy="18.5" r="2.5"></circle>
+                <circle cx="18.5" cy="18.5" r="2.5"></circle>
+              </svg>
+            </div>
+            <h3 class="feature-title">Certified Engineers</h3>
+            <p class="feature-desc">
+              Our sales engineers on our staff have years of experience and can
+              design any complete solar system.
+            </p>
+          </div>
+
+          <!-- Green Banner Card: Awards & Milestones -->
+          <div class="awards-card">
+            <h3>Awards &<br />Milestones</h3>
+            <p>Benefiting from nearly 20 years experience.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <div class="footer-container">
+        <div class="footer-grid">
+          <!-- Column 1: Quick Contact -->
+          <div class="footer-col">
+            <h4 class="footer-title">Quick Contact</h4>
+            <p class="contact-desc">
+              If you have any questions or need help, feel free to contact with
+              our team.
+            </p>
+            <a href="tel:9119121204" class="phone-link">
+              <i class="fas fa-phone-alt"></i> (141) 9119121204
+            </a>
+            <p class="address-text">
+              21/284, Kaveri Path, Sector 21, Mansarovar, Jaipur, Rajasthan
+              302020
+            </p>
+            <a
+              href="https://maps.app.goo.gl/jr89oV599ebH9PtR8"
+              target="_blank"
+              class="directions-link"
+            >
+              <i class="fas fa-map-marker-alt"></i> Get Directions
+            </a>
+          </div>
+
+          <!-- Column 3: Services -->
+          <div class="footer-col">
+            <h4 class="footer-title">Home</h4>
+            <ul class="footer-links">
+              <li><a href="#">Home </a></li>
+              <li><a href="#">About Us </a></li>
+              <li><a href="#">Services </a></li>
+              <li><a href="#">Contact </a></li>
+            </ul>
+          </div>
+
+          <!-- Column 4: Support -->
+          <div class="footer-col">
+            <h4 class="footer-title">Support</h4>
+            <ul class="footer-links">
+              <li><a href="#">Contact</a></li>
+              <li><a href="#">Terms & Conditions</a></li>
+            </ul>
+          </div>
+
+          <!-- Column 5: Products Catalogue & Download -->
+          <div class="footer-col">
+            <h4 class="footer-title">Products Catalogue</h4>
+
+            <a href="{% static 'images/Kwik.pdf' %}" class="download-pdf-btn">
+              <i class="fa-solid fa-download"></i>
+              Download PDF
+            </a>
+
+            <div class="social-links">
+              <a href="#" class="social-icon"
+                ><i class="fab fa-facebook-f"></i
+              ></a>
+              <a href="#" class="social-icon"
+                ><i class="fa-brands fa-instagram"></i
+              ></a>
+              <a href="#" class="social-icon"
+                ><i class="fab fa-linkedin-in"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Legal Bar -->
+      <div class="footer-bottom">
+        <div class="footer-bottom-container">
+          <div class="legal-links">
+            <a href="#">Terms & Conditions</a> -
+            <a href="#">Privacy Policy</a> -
+            <a href="#">Sitemap</a>
+          </div>
+          <div class="copyright-text">
+            ©2022 Solatec, All Rights Reserved. With Love by
+            <a href="#" class="credit-link">CMSSuperheroes</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
